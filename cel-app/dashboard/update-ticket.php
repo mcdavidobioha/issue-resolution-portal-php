@@ -11,7 +11,7 @@ if (empty($_SESSION['stlogin'])) {
 
 if (!isset($_SERVER['HTTP_REFERER'])) {
 
-    header('location:../../404.php');
+    header('location:404.php');
 }
 
 

@@ -1,10 +1,6 @@
 RewriteEngine On
 #Redirect to 404 page if empty or unknown url used
-RewriteCond %{REQUEST_FILENAME} -s [OR]
-RewriteCond %{REQUEST_FILENAME} -l [OR]
-RewriteCond %{REQUEST_FILENAME} -d
-RewriteRule ^.*$ - [NC,L]
-RewriteRule ^.*$ 404.php [NC,L]
+
 
 #Remove .php extension
 
@@ -13,3 +9,10 @@ RewriteRule ^.*$ 404.php [NC,L]
 
  RewriteCond %{REQUEST_FILENAME}.php -f
  RewriteRule ^ %{REQUEST_URI}.php [NC,L]
+
+
+RewriteCond %{REQUEST_FILENAME} -s [OR]
+RewriteCond %{REQUEST_FILENAME} -l [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^.*$ - [NC,L]
+RewriteRule ^.*$ 404.php [NC,L]

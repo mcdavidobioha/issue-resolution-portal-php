@@ -11,7 +11,7 @@ if (empty($_SESSION['stlogin'])) {
 
 if (!isset($_SERVER['HTTP_REFERER'])) {
 
-    header('location:../../404.php');
+    header('location:404.php');
 }
 if (isset($_POST['transfer'])) {
     $id = intval($_GET['id']);
@@ -175,7 +175,7 @@ toastr.error("Failure transferring ticket, please try again.")
                 if (deptID) {
                     $.ajax({
                         type: 'POST',
-                        url: 'fetch-staff.php',
+                        url: 'fetch-staff',
                         data: 'department_id=' + deptID,
                         success: function (html) {
                             $('#staff').html(html);

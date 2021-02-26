@@ -1,0 +1,58 @@
+<?php
+include "../../cel-plugins/library/config/database.php";
+include "../../cel-plugins/library/config/functions.php";
+include "../../cel-plugins/library/config/properties.php";
+
+?>
+
+<!DOCTYPE html>
+<html lang="en"> 
+    <title><?php echo "$pageTitle" ?></title>
+    <?php include "../../cel-plugins/library/includes/app/head.php" ?>
+
+<body class="app app-404-page">   	
+   
+    <div class="container mb-5">
+	    <div class="row">
+		    <div class="col-12 col-md-11 col-lg-7 col-xl-6 mx-auto">
+			    <div class="app-branding text-center mb-5">
+		            <a class="app-logo" href="<?php echo $home; ?>"><img class="logo-icon mr-2" src="<?php echo $favicon2; ?>" alt="logo"><span class="logo-text">IRP</span></a>
+	
+		        </div><!--//app-branding-->  
+			    <div class="app-card p-5 text-center shadow-sm">
+				    <h1 class="page-title mb-4">404<br><span class="font-weight-light">Page Not Found</span></h1>
+				    <div class="mb-4">
+					    Sorry, we can't find the page you're looking for. 
+				    </div>
+				    <a class="btn app-btn-primary cel-bgprimary" href="<?php echo $home; ?>">Go to home page</a>
+			    </div>
+		    </div><!--//col-->
+	    </div><!--//row-->
+    </div><!--//container-->
+   
+    
+    <footer class="app-footer">
+	    <div class="container text-center py-3">
+	         <!--/* This template is free as long as you keep the footer attribution link. If you'd like to use the template without the attribution link, you can buy the commercial license via our website: themes.3rdwavemedia.com Thank you for your support. :) */-->
+        <small class="copyright"> <?php include "../../cel-plugins/library/includes/footer.php"; ?></small>
+	       
+	    </div>
+    </footer><!--//app-footer-->
+
+    <!-- Javascript -->          
+    <script src="../../cel-plugins/dist/cel-app/plugins/popper.min.js"></script>
+    <script src="../../cel-plugins/dist/cel-app/plugins/bootstrap/js/bootstrap.min.js"></script>
+    
+    
+
+    
+    
+    <!-- Charts JS -->
+
+    
+    <!-- Page Specific JS -->
+    <script src="../../cel-plugins/dist/cel-app/js/app.js"></script>
+
+</body>
+</html> 
+
