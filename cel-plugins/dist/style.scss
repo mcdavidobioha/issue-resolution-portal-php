@@ -1,0 +1,33 @@
+@import "icons/bootstrap-icon/bootstrap-icons.css";
+
+//Constants
+$cel-bgPrimary: #fafafa;
+$cel-primary: #df083c;
+$cel-primaryDark: #a20c44;
+$cel-bgGradient:
+ linear-gradient(90deg, hsla(345, 93%, 45%, 1) 0%, hsla(338, 86%, 34%, 1) 100%)
+ -moz-linear-gradient(90deg, hsla(345, 93%, 45%, 1) 0%, hsla(338, 86%, 34%, 1) 100%)
+-webkit-linear-gradient(90deg, hsla(345, 93%, 45%, 1) 0%, hsla(338, 86%, 34%, 1) 100%)
+;
+
+@font-face {
+  font-family: Roboto, sans-serif;
+   src: url("fonts/Roboto/Roboto-Regular.ttf");
+}
+html, body {
+  background: $cel-bgPrimary;
+  box-sizing: border-box;
+}
+
+.cel-wrapper {
+width: 100%;
+  background: $cel-bgPrimary;
+}
+.cel-card {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  margin: 5em auto;
+  background: #ffffff;
+}
+
