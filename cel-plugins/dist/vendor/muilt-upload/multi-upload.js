@@ -39,7 +39,7 @@ function handleFileSelect(e) {
     fileReader.onload = (function(readerEvt) {
       return function(e) {
         //Apply the validation rules for attachments upload
-        ApplyFileValidationRules(readerEvt);
+        // ApplyFileValidationRules(readerEvt);
 
         //Render attachments thumbnails.
         RenderThumbnail(e, readerEvt);
@@ -109,7 +109,7 @@ jQuery(function($) {
 
 //Apply the validation rules for attachments upload
 function ApplyFileValidationRules(readerEvt) {
-  //To check file type according to upload conditions
+  // To check file type according to upload conditions
   if (CheckFileType(readerEvt.type) == false) {
     swal.fire("Error",
       "The file (" +
@@ -151,9 +151,18 @@ function CheckFileType(fileType) {
   } else if (fileType == "image/png") {
     return true;
   } else if (fileType == "image/gif") {
-  } else if (fileType == "document/pdf") {
     return true;
-  } else {
+  } else if (fileType == "application/pdf") {
+    return true;
+  }
+  else if(fileType == "application/msword") {
+    return true;
+  }
+
+  else if(fileType == "text/csv") {
+    return true;
+  }
+  else {
     return false;
   }
   return true;

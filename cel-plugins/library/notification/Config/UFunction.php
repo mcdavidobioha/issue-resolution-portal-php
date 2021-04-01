@@ -1,13 +1,13 @@
 <?php
 
-error_reporting(0);
+error_reporting(1);
 
 class UFunction{
 
     private $DBHOST = '127.0.0.1';
     private $DBUSER = 'root';
     private $DBPASS = '';
-    private $DBNAME = 'test_notify';
+    private $DBNAME = 'cel-cms';
     public $conn;
 
     public function __construct(){

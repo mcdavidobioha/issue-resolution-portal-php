@@ -90,8 +90,8 @@
                         var status = JSON.parse(response);
                         if(status.status == 101){
                             counter++;
-                            $('.counter').text(counter).show();
-                            $('.notification').load('Ajax/Notification.php');
+                            $('.count').text(counter).show();
+                            $('.dropdown-menu-content').load('Ajax/Notification.php');
                             $("#form-submit").trigger("reset");
                             console.log(status.msg);
                         }

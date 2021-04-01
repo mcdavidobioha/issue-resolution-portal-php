@@ -14,10 +14,10 @@ if($_SERVER['REQUEST_METHOD'] == 'POST'){
 
         if(!empty(trim($subject)) && !empty(trim($comment))){
 
-            $fields['n_sub'] = $subject;
-            $fields['n_msg'] = $comment;
+            $fields['tickte_name'] = $subject;
+            $fields['ticket_remarks'] = $comment;
 
-            $insert = $UDF_call->insert('notification', $fields);
+            $insert = $UDF_call->insert('irp92_tickets', $fields);
             if($insert){
 
                 $json_parr['status'] = 101;

@@ -860,7 +860,7 @@
             }
 
             /* Backwards compatibility for the defaults */
-            _fnCompatOpts(defaults);
+            _fnComptopts(defaults);
             _fnCompatCols(defaults.column);
 
             /* Convert the camel-case defaults to Hungarian */
@@ -930,7 +930,7 @@
             oSettings.oInstance = (_that.length === 1) ? _that : $this.dataTable();
 
             // Backwards compatibility, before we apply all the defaults
-            _fnCompatOpts(oInit);
+            _fnComptopts(oInit);
             _fnLanguageCompat(oInit.oLanguage);
 
             // If the length menu is given, but the init display length is not, use the length menu
@@ -1747,7 +1747,7 @@
      * change only.
      *  @param {object} init Object to map
      */
-    function _fnCompatOpts(init) {
+    function _fnComptopts(init) {
         _fnCompatMap(init, 'ordering', 'bSort');
         _fnCompatMap(init, 'orderMulti', 'bSortMulti');
         _fnCompatMap(init, 'orderClasses', 'bSortClasses');

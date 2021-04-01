@@ -1,5 +1,5 @@
-@import "icons/bootstrap-icon/bootstrap-icons.css";
-
+@import url("icons/bootstrap-icon/bootstrap-icons.css");
+@import url("icons/fontawesome/css/fontawesome.css");
 
 @font-face {
   font-family: Roboto, sans-serif;
@@ -64,6 +64,11 @@ input[type="color"]:focus,
 .cel-bgprimary {
     background: #df083c !important;
     color: #ffffff !important;
+    border: 1px solid #df083c !important;
+}
+.cel-bgprimarylite {
+    background: #df083c !important;
+    color: #ffffff !important;
 }
 .cel-btn-primary {
     background: #df083c !important;
@@ -122,6 +127,41 @@ width: 100%;
 }
 
 /*Dashboard*/
+
+.app-login .admin-login {
+
+    background-image:
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url('cel-app/images/background/bg-2.jpg');
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    height: 100vh;
+    min-height: 100%;
+
+}
+.app-login .auth-background-holder {
+
+    background-image:
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url('cel-app/images/background/bg-1.jpg') !important;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    height: 100vh;
+    min-height: 100%;
+
+}
+.app #myVideo {
+  object-fit: cover;
+  width: 100vw;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+
+
 .app-btn-secondary:hover {
     border: 1px solid #df083c !important;
     color:  #df083c !important;
@@ -206,16 +246,7 @@ background-color: #df083c !important;
      white-space: nowrap;
     vertical-align: baseline;
 }
-    /*display: inline-block;*/
-    /*padding: .35em .65em;*/
-    /*font-size: 0.75em;*/
-    /*font-weight: 700;*/
-    /*line-height: 1;*/
-    /*color: #fff;*/
-    /*text-align: center;*/
-    /*white-space: nowrap;*/
-    /*vertical-align: baseline;*/
-    /*border-radius: .25rem;*/
+
 /*Datatable*/
 a.buttons-collection {
         margin-left: 1em;
@@ -229,6 +260,8 @@ button.dt-button, div.dt-button, a.dt-button, input.dt-button {
         color: #fff;
     background-color:  #df083c !important;
     border-color:  #df083c !important;
+    border-radius: 2px;
+    width: 20px;
 }
 .page-item.active .page-link:hover {
        color: #fff;
@@ -238,88 +271,111 @@ button.dt-button, div.dt-button, a.dt-button, input.dt-button {
 
 .page-link {
     padding: 0.5em !important;
-    color: #df083c !important;
+        cursor: default;
+    color: #666 !important;
+    background: transparent;
+    box-shadow: none;
 }
 .page-item.active .page-link {
     color: #ffffff !important;
 }
 
-table.dataTable thead .sorting_asc {
+    /*Upload*/
+    input[type="file"] {
+        display: block;
+    }
 
-}
+    .imageThumb {
+        max-height: 8em;
+        padding: 1px;
+    }
 
-.dataTables_wrapper .dataTables_paginate .paginate_button {
-    padding: 0.3em !important;
-}
-.dataTables_wrapper:hover {
-    background: none !important;
-}
+    .pip {
+        display: inline-block;
+        margin: 10px 10px 0 0;
+    }
 
-div.dataTables_wrapper div.dataTables_length, div.dataTables_wrapper div.dataTables_filter, div.dataTables_wrapper div.dataTables_info, div.dataTables_wrapper div.dataTables_paginate div.dt-buttons {
-padding: 1em !important;
-}
+    .remove {
+        display: block;
+        margin-top: 0.4em;
+        background: #df083c;
+        color: white;
+        text-align: center;
+        padding: 0.5em;
+        border-radius: 0.2em;
+    }
+
+    .remove:hover {
+        background: #df083c;
+        color: #ffffff;
+    }
+
+    .custom-file-input {
+        color: #ffffff;
+    }
+
+    .custom-file-input::-webkit-file-upload-button {
+        visibility: hidden;
+    }
+
+    .custom-file-input::before {
+        content: 'Select files';
+        color: #ffffff;
+        display: inline-block;
+        background: #df083c;
+        border: 1px solid #df083c;
+        border-radius: 3px;
+        padding: 5px 8px;
+        outline: none;
+        white-space: nowrap;
+        -webkit-user-select: none;
+        cursor: pointer;
+        /*text-shadow: 1px 1px #fff;*/
+        font-weight: 700;
+        font-size: 10pt;
+    }
+
+    .custom-file-input:hover::before {
+        border-color: #df083c;
+    }
+
+    .custom-file-input:active {
+        outline: 0;
+    }
+
+    .custom-file-input:active::before {
+        background: #df083c;
+    }
+
+    /*textarea counter*/
+
+    #the-count {
+        float: right;
+        padding: 0.1rem 0 0 0;
+        font-size: 0.875rem;
+    }
+
+/* ticket*/
+  .ticket-header {
+        font-weight: 500;
+        text-transform: uppercase;
+        font-size: small;
+    }
+    .ticket-header span {
+        color:#df083c ;
+        margin-left: 0.2em;
+    }
+    .ticket-body {
+        font-weight: 500;
+        text-transform: capitalize ;
+         font-size: small;
+        margin-bottom: 0.3em;
+    }
+    .ticket-body span {
+        margin-left: 0.2em;
+    }
 
 
-/*Upload*/
-input[type="file"] {
-  display: block;
-}
-.imageThumb {
-  max-height: 8em;
-  padding: 1px;
-}
-.pip {
-  display: inline-block;
-  margin: 10px 10px 0 0;
-}
-.remove {
-  display: block;
-    margin-top: 0.4em;
-  background: #df083c;
-  color: white;
-  text-align: center;
-    padding: 0.5em;
-    border-radius: 0.2em;
-}
-.remove:hover {
-  background: #df083c;
-  color: #ffffff;
-}
-.custom-file-input {
-  color: #ffffff;
-}
-.custom-file-input::-webkit-file-upload-button {
-  visibility: hidden;
-}
-.custom-file-input::before {
-  content: 'Select files';
-  color: #ffffff;
-  display: inline-block;
-  background: #df083c;
-  border: 1px solid #df083c;
-  border-radius: 3px;
-  padding: 5px 8px;
-  outline: none;
-  white-space: nowrap;
-  -webkit-user-select: none;
-  cursor: pointer;
-  /*text-shadow: 1px 1px #fff;*/
-  font-weight: 700;
-  font-size: 10pt;
-}
-.custom-file-input:hover::before {
-  border-color: #df083c;
-}
-.custom-file-input:active {
-  outline: 0;
-}
-.custom-file-input:active::before {
-  background: #df083c;
-}
 
-/*textarea counter*/
-#the-count {
-  float: right;
-  padding: 0.1rem 0 0 0;
-  font-size: 0.875rem;
-}
+
+

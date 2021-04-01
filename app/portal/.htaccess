@@ -1,0 +1,22 @@
+RewriteEngine On
+#Redirect to 404 page if empty or unknown url used
+
+
+#Remove .php extension
+
+ RewriteCond %{THE_REQUEST} /([^.]+)\.php [NC]
+ RewriteRule ^ /%1 [NC,L,R]
+
+ RewriteCond %{REQUEST_FILENAME}.php -f
+ RewriteRule ^ %{REQUEST_URI}.php [NC,L]
+
+
+RewriteCond %{REQUEST_FILENAME} -s [OR]
+RewriteCond %{REQUEST_FILENAME} -l [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^.*$ - [NC,L]
+RewriteRule ^.*$ ../404.php [NC,L]
+
+<FilesMatch "^.*?api.*?$">
+SetHandler php5-script
+</FilesMatch>

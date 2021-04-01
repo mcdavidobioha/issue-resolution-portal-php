@@ -12,6 +12,7 @@
         <link id="theme-style" rel="stylesheet" href="cel-plugins/dist/vendor/toastr/toastr.min.css">
       <link  rel="stylesheet" href="cel-plugins/dist/vendor/sweetalert2/css/sweetalert2.min.css">
          <script type="application/javascript" src="cel-plugins/dist/vendor/jquery/jquery-3.5.1.min.js"></script>
+
 <!--    <script src="cel-plugins/dist/vendor/sweetalert2/js/sweetalert.min.js"></script>-->
     <script src="cel-plugins/dist/vendor/sweetalert2/js/sweetalert2.all.min.js"></script>
     <script src="cel-plugins/dist/vendor/toastr/toastr.min.js"></script>
@@ -26,11 +27,11 @@
     <link id="theme-style" rel="stylesheet" href="cel-plugins/dist/vendor/bootstrap-table/css/bootstrap-editable.css">
     <link id="theme-style" rel="stylesheet" href="cel-plugins/dist/vendor/bootstrap-table/css/bootstrap-table.min.css">
 
-         <script type="application/javascript" src="cel-plugins/dist/vendor/jquery/jquery-3.5.1.min.js"></script>
-<!--    <script src="cel-plugins/dist/vendor/sweetalert2/js/sweetalert.min.js"></script>-->
-    <script src="cel-plugins/dist/vendor/sweetalert2/js/sweetalert2.all.min.js"></script>
-    <script src="cel-plugins/dist/vendor/toastr/toastr.min.js"></script>
-    <script>
+<link id="theme-style" rel="stylesheet" href="cel-plugins/dist/vendor/loader/loader.css">
+<!--<link id="theme-style" rel="stylesheet" href="../cel-plugins/dist/vendor/toastr/toastr.min.css">-->
+<link rel="stylesheet" href="cel-plugins/dist/vendor/sweetalert2/css/sweetalert2.min.css">
+<script type="application/javascript" src="cel-plugins/dist/vendor/jquery/jquery-3.5.1.min.js"></script>
+<script src="cel-plugins/dist/vendor/sweetalert2/js/sweetalert2.all.min.js"></script>
+<script src=".cel-plugins/dist/vendor/toastr/toastr.min.js"></script>
 
-    </script>
 

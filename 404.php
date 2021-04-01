@@ -1,7 +1,7 @@
 <?php
-include "cel-plugins/library/config/database.php";
 include "cel-plugins/library/config/functions.php";
 include "cel-plugins/library/config/properties.php";
+maintain($link);
 
 ?>
 

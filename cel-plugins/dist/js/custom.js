@@ -1,23 +1,32 @@
+
 //Loader
-function onReady(callback) {
-  var intervalId = window.setInterval(function() {
-    if (document.getElementsByTagName('body')[0] !== undefined) {
-      window.clearInterval(intervalId);
-      callback.call(this);
-    }
-  }, 1000);
-  e.preventDefault();
-}
+// function onReady(callback) {
+//   var intervalId = window.setInterval(function() {
+//     if (document.getElementsByTagName('body')[0] !== undefined) {
+//       window.clearInterval(intervalId);
+//       callback.call(this);
+//     }
+//   }, 1000);
+//   e.preventDefault();
+// }
+//
+// function setVisible(selector, visible) {
+//   document.querySelector(selector).style.display = visible ? 'block' : 'none';
+// }
+//
+// onReady(function() {
+//   setVisible('.app', true);
+//   setVisible('#loader', false);
+//
+// });
+// window.history.pushState('data','title','/test')
 
-function setVisible(selector, visible) {
-  document.querySelector(selector).style.display = visible ? 'block' : 'none';
-}
+//static loading
 
-onReady(function() {
-  setVisible('.app', true);
-  setVisible('#loader', false);
 
-});
+
+//logout if idle
+
 
 //Darkmode
 
@@ -368,5 +377,5 @@ filesListView2.render();
       multiImgPreview(this, 'div.imgGallery');
     });
   });
-// image preview 2
+//navbar
 

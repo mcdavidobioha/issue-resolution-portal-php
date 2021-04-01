@@ -1,0 +1,31 @@
+
+div.files {
+  background: #eee;
+  padding: 1rem;
+  margin: 1rem 0;
+  border-radius: 10px;
+}
+div.files ul {
+  list-style: none;
+  padding: 0;
+  max-height: 150px;
+  overflow: auto;
+}
+div.files ul li {
+  padding: 0.5rem 0;
+  padding-right: 2rem;
+  position: relative;
+}
+div.files ul li i {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  right: 0;
+  transform: translatey(-50%);
+}
+
+
+span.file-size {
+  color: #999;
+  padding-left: 0.5rem;
+}
