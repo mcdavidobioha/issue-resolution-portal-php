@@ -378,4 +378,56 @@ button.dt-button, div.dt-button, a.dt-button, input.dt-button {
 
 
 
+/* Absolute Center Spinner */
+#load {
+  position: fixed;
+  z-index: 3000;
+  height: 2em;
+  width: 2em;
+  overflow: visible;
+  margin: auto;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+}
 
+/* Transparent Overlay */
+#load:before {
+  content: '';
+  display: block;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+    background: radial-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.8));
+
+  background: -webkit-radial-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.8));
+}
+    #load:not(:required):after {
+  content: '';
+  display: block;
+  font-size: 10px;
+  width: 1em;
+  height: 1em;
+  margin-top: -0.5em;
+  -webkit-animation: spinner 150ms infinite linear;
+  -moz-animation: spinner 150ms infinite linear;
+  -ms-animation: spinner 150ms infinite linear;
+  -o-animation: spinner 150ms infinite linear;
+  animation: spinner 150ms infinite linear;
+  border-radius: 0.5em;
+  -webkit-box-shadow: hsla(345, 93%, 45%, 1) 1.5em 0 0 0, hsla(345, 93%, 45%, 1) 1.1em 1.1em 0 0, hsla(345, 93%, 45%, 1) 0 1.5em 0 0, hsla(345, 93%, 45%, 1) -1.1em 1.1em 0 0, hsla(345, 93%, 45%, 1) -1.5em 0 0 0, hsla(345, 93%, 45%, 1) -1.1em -1.1em 0 0, hsla(345, 93%, 45%, 1) 0 -1.5em 0 0, hsla(345, 93%, 45%, 1) 1.1em -1.1em 0 0;
+box-shadow: hsla(345, 93%, 45%, 1) 1.5em 0 0 0, hsla(345, 93%, 45%, 1) 1.1em 1.1em 0 0, hsla(345, 93%, 45%, 1) 0 1.5em 0 0, hsla(345, 93%, 45%, 1)-1.1em 1.1em 0 0, hsla(345, 93%, 45%, 1) -1.5em 0 0 0, hsla(345, 93%, 45%, 1) -1.1em -1.1em 0 0, hsla(345, 93%, 45%, 1) 0 -1.5em 0 0, hsla(345, 93%, 45%, 1) 1.1em -1.1em 0 0;
+}
+/*#load {*/
+/*	display: block;*/
+/*	position: absolute;*/
+/*	right: 10px;*/
+/*	top: 10px;*/
+/*	background: url(img/loader.gif);*/
+/*	width: 43px;*/
+/*	height: 11px;*/
+/*	text-indent: -9999em;*/
+/*}*/

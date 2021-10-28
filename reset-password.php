@@ -1,13 +1,14 @@
 <?php
 include "cel-plugins/library/config/functions.php";
 include "cel-plugins/library/config/properties.php";
+require_once "cel-plugins/library/processor/login.php";
 
 maintain($link);
 
 if(isset($_REQUEST['email']) && !empty($_REQUEST['email']) AND isset($_REQUEST['secret_key']) && !empty($_REQUEST['secret_key'])){
     // Verify data
-    $email = mysqli_real_escape_string($link, validate($_GET['email'])); // Set email variable
-    $hash = mysqli_real_escape_string($link,validate($_GET['secret_key'])); // Set hash variable
+    $email = mysqli_real_escape_string($link, $loginParam->validate($_GET['email'])); // Set email variable
+    $hash = mysqli_real_escape_string($link,$loginParam->validate($_GET['secret_key'])); // Set hash variable
 
     $search = mysqli_query($link, "SELECT email, secret_key FROM irp92_users WHERE email='" .$email."' AND secret_key='".$hash."' ");
 
@@ -37,7 +38,7 @@ $(document).ready(function() {
 })
 })
 </script>";
-        $redirect = 'Redirecting to login page <img src="cel-plugins/dist/img/spinner.gif" style="background: transparent; width: 50px; height: auto;" class="img-fluid">';
+        $redirect = 'Redirecting to login page <img src="cel-plugins/dist/img/spinner.gif" style="background: transparent; width: 50px; height: auto;" class="img-fluid" alt="loader">';
         header("refresh:5;url=login.php");
     }else{
                  $msg = '<script type="text/javascript">

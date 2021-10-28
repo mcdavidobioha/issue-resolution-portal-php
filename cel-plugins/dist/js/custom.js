@@ -1,29 +1,53 @@
 
 //Loader
-// function onReady(callback) {
-//   var intervalId = window.setInterval(function() {
-//     if (document.getElementsByTagName('body')[0] !== undefined) {
-//       window.clearInterval(intervalId);
-//       callback.call(this);
-//     }
-//   }, 1000);
-//   e.preventDefault();
-// }
-//
-// function setVisible(selector, visible) {
-//   document.querySelector(selector).style.display = visible ? 'block' : 'none';
-// }
-//
-// onReady(function() {
-//   setVisible('.app', true);
-//   setVisible('#loader', false);
-//
-// });
-// window.history.pushState('data','title','/test')
+function onReady(callback) {
+  var intervalId = window.setInterval(function() {
+    if (document.getElementsByTagName('body')[0] !== undefined) {
+      window.clearInterval(intervalId);
+      callback.call(this);
+    }
+  }, 1000);
 
-//static loading
+}
+//
+function setVisible(selector, visible) {
+  document.querySelector(selector).style.display = visible ? 'block' : 'none';
+}
+//
+onReady(function() {
+  setVisible('.app', true);
+  setVisible('#loader', false);
+
+});
 
 
+
+  $(document).ready(function() {
+
+
+	// $("a[href$='.php']").click(function(){
+	$("").click(function(){
+		var toLoad = $(this).attr('href')+' .app-content';
+		$('.app-content').hide('3000','linear',loadContent);
+		$('#load').remove();
+		$('.app').append('<span id="load">LOADING...</span>');
+		$('#load').fadeIn('normal');
+		// window.location.hash = $(this).attr('href')
+		// .substr(0,$(this).attr('href').length-0);
+		function loadContent() {
+			$('.app-content').load(toLoad,'',showNewContent())
+		}
+		function showNewContent() {
+			$('.app-content').show('3000','linear',hideLoader());
+		}
+		function hideLoader() {
+			$('#load').fadeOut('normal');
+		}
+		return false;
+
+	});
+
+});
 
 //logout if idle
 
