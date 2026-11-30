@@ -15,6 +15,8 @@ A legacy PHP and MySQL portal for submitting, tracking, and resolving support ti
 
 The app expects PHP with `mysqli` and GD, MySQL with a compatible `irp92_*` schema, and Apache rewrite support for extensionless URLs. It does not ship a database dump or accounts. The legacy external wallet login has been removed; staff and administrators use local accounts in the database.
 
+Use [`.env.example`](.env.example) as a reference when setting environment variables for the PHP process. Replace the example values in your local or hosting configuration. The app reads the process environment and does not load `.env` files automatically.
+
 | Environment variables | Purpose |
 | --- | --- |
 | `PORTAL_DB_HOST`, `PORTAL_DB_USER`, `PORTAL_DB_PASSWORD`, `PORTAL_DB_NAME` | MySQL connection |
