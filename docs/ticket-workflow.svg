@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 156" role="img" aria-labelledby="title">
+  <title id="title">Ticket workflow: submit, review, resolve</title>
+  <rect width="800" height="156" rx="14" fill="#172635"/>
+  <g fill="#233c50" stroke="#7098b5">
+    <rect x="25" y="38" width="220" height="80" rx="10"/>
+    <rect x="290" y="38" width="220" height="80" rx="10"/>
+    <rect x="555" y="38" width="220" height="80" rx="10"/>
+  </g>
+  <path d="M255 78h26m-6-5 6 5-6 5m245-5h26m-6-5 6 5-6 5" fill="none" stroke="#b1e7de" stroke-width="2"/>
+  <g fill="#f2f8ff" font-family="system-ui,sans-serif" font-size="22" text-anchor="middle">
+    <text x="135" y="85">Submit a ticket</text>
+    <text x="400" y="85">Review and assign</text>
+    <text x="665" y="85">Resolve and track</text>
+  </g>
+</svg>
